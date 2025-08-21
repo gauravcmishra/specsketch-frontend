@@ -10,7 +10,10 @@ export default function App(){
         <li><strong>Table Builder</strong>: columns + rows → sortable table.</li>
         <li><strong>Code Exporter</strong>: types + component code you can copy.</li>
       </ul>
-      <p style={{color:'var(--muted)'}}>API base is proxied from Vite to <code>http://localhost:4001</code>.</p>
+      <p style={{color:'var(--muted)'}}>
+        API base is <code>{import.meta.env.VITE_API_BASE}</code>.
+      </p>
+
     </div>
   );
 }
